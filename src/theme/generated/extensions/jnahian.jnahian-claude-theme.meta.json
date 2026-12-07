@@ -1,0 +1,52 @@
+{
+  "extensionId": "06dd1efc-f674-4eb5-ad2d-b589489e7e74",
+  "extensionName": "jnahian-claude-theme",
+  "publisherName": "jnahian",
+  "displayName": "Claude Theme by jnahian",
+  "version": "0.2.0",
+  "extractedAt": "2026-12-07T18:27:14.848Z",
+  "installCount": 9064,
+  "themes": [
+    {
+      "name": "Claude Light",
+      "label": "Claude Light",
+      "colors": {
+        "editor.background": "#FAF9F5",
+        "editor.foreground": "#2C2C2C",
+        "statusBar.background": "#C15F3C",
+        "statusBar.foreground": "#FFFFFF",
+        "statusBar.border": "#A14A2F",
+        "activityBar.background": "#F0EFED",
+        "activityBar.foreground": "#2C2C2C",
+        "activityBar.activeBorder": "#C15F3C",
+        "sideBar.background": "#F5F4ED",
+        "sideBar.foreground": "#2C2C2C",
+        "sideBar.border": "#E8E6E3",
+        "sideBarSectionHeader.background": "#F0EFED",
+        "sideBarSectionHeader.foreground": "#2C2C2C"
+      },
+      "type": "light"
+    },
+    {
+      "name": "Claude Dark",
+      "label": "Claude Dark",
+      "colors": {
+        "editor.background": "#1A1815",
+        "editor.foreground": "#E8E6E3",
+        "statusBar.background": "#C15F3C",
+        "statusBar.foreground": "#FFFFFF",
+        "statusBar.border": "#A14A2F",
+        "activityBar.background": "#2A251D",
+        "activityBar.foreground": "#E8E6E3",
+        "activityBar.activeBorder": "#C15F3C",
+        "sideBar.background": "#201D18",
+        "sideBar.foreground": "#E8E6E3",
+        "sideBar.border": "#3A352B",
+        "sideBarSectionHeader.background": "#2A251D",
+        "sideBarSectionHeader.foreground": "#E8E6E3"
+      },
+      "type": "dark"
+    }
+  ],
+  "source": "openvsx"
+}

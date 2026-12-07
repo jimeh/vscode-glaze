@@ -3,9 +3,9 @@
   "extensionName": "blue-light",
   "publisherName": "msnilshartmann",
   "displayName": "Blue Light Theme",
-  "version": "0.6.3",
-  "extractedAt": "2026-02-08T00:11:17.281Z",
-  "installCount": 3252,
+  "version": "0.6.4",
+  "extractedAt": "2026-12-07T18:25:32.724Z",
+  "installCount": 101329,
   "themes": [
     {
       "name": "Blue Light Theme 2022",
@@ -44,5 +44,5 @@
       "type": "light"
     }
   ],
-  "source": "openvsx"
+  "source": "marketplace"
 }

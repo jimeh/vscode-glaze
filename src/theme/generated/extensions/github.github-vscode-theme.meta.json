@@ -3,9 +3,9 @@
   "extensionName": "github-vscode-theme",
   "publisherName": "GitHub",
   "displayName": "GitHub Theme",
-  "version": "6.3.5",
-  "extractedAt": "2026-02-08T00:10:28.604Z",
-  "installCount": 18118238,
+  "version": "6.5.0",
+  "extractedAt": "2026-12-07T18:25:20.682Z",
+  "installCount": 20815061,
   "themes": [
     {
       "name": "GitHub Light Default",
@@ -174,7 +174,7 @@
       "label": "GitHub Dark Dimmed",
       "colors": {
         "editor.background": "#22272E",
-        "editor.foreground": "#ADBAC7",
+        "editor.foreground": "#D1D7E0",
         "titleBar.activeBackground": "#22272E",
         "titleBar.activeForeground": "#768390",
         "titleBar.inactiveBackground": "#1C2128",
@@ -185,13 +185,13 @@
         "statusBar.border": "#444C56",
         "statusBar.focusBorder": "#316DCA",
         "activityBar.background": "#22272E",
-        "activityBar.foreground": "#ADBAC7",
+        "activityBar.foreground": "#D1D7E0",
         "activityBar.activeBorder": "#EC775C",
         "sideBar.background": "#1C2128",
-        "sideBar.foreground": "#ADBAC7",
+        "sideBar.foreground": "#D1D7E0",
         "sideBar.border": "#444C56",
         "sideBarSectionHeader.background": "#1C2128",
-        "sideBarSectionHeader.foreground": "#ADBAC7",
+        "sideBarSectionHeader.foreground": "#D1D7E0",
         "sideBarSectionHeader.border": "#444C56"
       },
       "type": "dark"

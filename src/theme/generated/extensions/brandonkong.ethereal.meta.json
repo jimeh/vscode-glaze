@@ -1,0 +1,40 @@
+{
+  "extensionId": "1cf21123-f4e0-4ec5-b0b8-c042c62920e3",
+  "extensionName": "ethereal",
+  "publisherName": "brandonkong",
+  "displayName": "ethereal",
+  "version": "0.2.0",
+  "extractedAt": "2026-12-07T18:27:26.685Z",
+  "installCount": 8510,
+  "themes": [
+    {
+      "name": "ethereal",
+      "label": "ethereal",
+      "colors": {
+        "editor.background": "#181028",
+        "editor.foreground": "#C5BDD6",
+        "titleBar.activeBackground": "#0A0612",
+        "titleBar.activeForeground": "#C5BDD6",
+        "titleBar.inactiveBackground": "#0A0612",
+        "titleBar.inactiveForeground": "#9089B0",
+        "titleBar.border": "#000000",
+        "statusBar.background": "#1F1530",
+        "statusBar.foreground": "#C5BDD6",
+        "statusBar.border": "#3A2A55",
+        "statusBar.focusBorder": "#7C5CB8",
+        "activityBar.background": "#0A0612",
+        "activityBar.foreground": "#D8D2E8",
+        "activityBar.activeBackground": "#CF88FF",
+        "activityBar.activeBorder": "#CF88FF",
+        "sideBar.background": "#100A1C",
+        "sideBar.foreground": "#C5BDD6",
+        "sideBar.border": "#000000",
+        "sideBarSectionHeader.background": "#000000",
+        "sideBarSectionHeader.foreground": "#9089B0",
+        "sideBarSectionHeader.border": "#3A2A55"
+      },
+      "type": "dark"
+    }
+  ],
+  "source": "openvsx"
+}
