@@ -3,13 +3,37 @@
   "extensionName": "one-monokai",
   "publisherName": "azemoh",
   "displayName": "One Monokai Theme",
-  "version": "0.5.2",
-  "extractedAt": "2026-02-08T00:10:30.080Z",
-  "installCount": 2810376,
+  "version": "1.3.0",
+  "extractedAt": "2026-12-15T00:29:24.441Z",
+  "installCount": 2977025,
   "themes": [
     {
       "name": "One Monokai",
       "label": "One Monokai",
+      "colors": {
+        "editor.background": "#282C34",
+        "titleBar.activeBackground": "#282C34",
+        "titleBar.activeForeground": "#9DA5B4",
+        "titleBar.inactiveBackground": "#282C34",
+        "titleBar.inactiveForeground": "#6B717D",
+        "titleBar.border": "#181A1F",
+        "statusBar.background": "#21252B",
+        "statusBar.foreground": "#9DA5B4",
+        "statusBar.border": "#181A1F",
+        "statusBar.focusBorder": "#528BFF",
+        "activityBar.background": "#2F333D",
+        "activityBar.foreground": "#D7DAE0",
+        "activityBar.activeBorder": "#528BFF",
+        "sideBar.background": "#21252B",
+        "sideBar.border": "#181A1F",
+        "sideBarSectionHeader.background": "#282C34",
+        "sideBarSectionHeader.border": "#181A1F"
+      },
+      "type": "dark"
+    },
+    {
+      "name": "One Monokai Classic",
+      "label": "One Monokai Classic",
       "colors": {
         "editor.background": "#282C34",
         "titleBar.activeBackground": "#282C34",
